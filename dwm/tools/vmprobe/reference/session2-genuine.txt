@@ -1,0 +1,166 @@
+lpc F0000000
+lpc 40000032
+lpc 40000039
+state Idle input HintPolicyOrModeChanged
+  udwm Transport+
+  EnabledByPolicy [1]
+  Overridden [0]
+  capabilities DisplayModeViaGdi 1
+  capabilities DisplayModeViaMil 1
+  capabilities GraphicsAssesment 1
+  capabilities AllVerified 1
+  udwm Kernel+
+  udwm Composition+
+  -> HasDesktopComposition
+lpc 4000002F
+lpc 40000022
+lpc 40000023
+lpc 4000002D
+lpc 40000039
+state HasDesktopComposition input HintPolicyOrModeChanged
+  EnabledByPolicy [0]
+  Overridden [0]
+  udwm Kernel-
+  udwm Composition-
+  udwm Transport-
+  -> Restarting
+lpc 40000024
+state Restarting input RedirectionStopped
+  udwm Transport+
+  EnabledByPolicy [0]
+  Overridden [0]
+  udwm Transport-
+  -> Idle
+lpc 4000002D
+lpc 40000039
+state Idle input HintPolicyOrModeChanged
+  udwm Transport+
+  EnabledByPolicy [1]
+  Overridden [0]
+  udwm Kernel+
+  udwm Composition+
+  -> HasDesktopComposition
+lpc 40000022
+lpc 40000023
+lpc 4000002D
+lpc 4000001C
+state HasDesktopComposition input Input_HintRequestEnableChange
+  Overridden [1]
+  EnabledByPolicy [1]
+  Overridden [1]
+  udwm Kernel-
+  udwm Composition-
+  udwm Transport-
+  -> Restarting
+lpc 40000024
+state Restarting input RedirectionStopped
+  udwm Transport+
+  EnabledByPolicy [1]
+  Overridden [1]
+  udwm Transport-
+  -> Idle
+state Idle input Input_HintRequestEnableChange
+  Overridden [0]
+  udwm Transport+
+  EnabledByPolicy [1]
+  Overridden [0]
+  udwm Kernel+
+  udwm Composition+
+  -> HasDesktopComposition
+lpc 40000022
+lpc 40000023
+lpc 4000002D
+lpc 4000003A
+  udwm ModeChange [1718, 929, 16]
+state HasDesktopComposition input HintPolicyOrModeChanged
+  EnabledByPolicy [1]
+  Overridden [0]
+  capabilities DisplayModeViaGdi 0
+  capabilities AllVerified 0
+  udwm Kernel-
+  udwm Composition-
+  udwm Transport-
+  -> Restarting
+lpc 4000002F
+lpc 40000024
+state Restarting input RedirectionStopped
+  udwm Transport+
+  EnabledByPolicy [1]
+  Overridden [0]
+  udwm Transport-
+  -> Idle
+lpc 4000002D
+lpc 4000003A
+  udwm ModeChange [1718, 929, 32]
+state Idle input HintPolicyOrModeChanged
+  udwm Transport+
+  EnabledByPolicy [1]
+  Overridden [0]
+  capabilities DisplayModeViaGdi 1
+  capabilities DisplayModeViaMil 1
+  capabilities GraphicsAssesment 1
+  capabilities AllVerified 1
+  udwm Kernel+
+  udwm Composition+
+  -> HasDesktopComposition
+lpc 4000002F
+lpc 40000022
+lpc 40000023
+lpc 4000000A
+lpc 4000002F
+lpc 4000002D
+lpc 40000032
+state HasDesktopComposition input HintPolicyOrModeChanged
+  EnabledByPolicy [0]
+  Overridden [0]
+  udwm Kernel-
+  udwm Composition-
+  udwm Transport-
+  -> Restarting
+lpc 4000003A
+  udwm ModeChange [1440, 900, 32]
+state Restarting input HintPolicyOrModeChanged
+  -> Restarting
+lpc 40000032
+lpc 40000024
+state Restarting input RedirectionStopped
+  udwm Transport+
+  EnabledByPolicy [0]
+  Overridden [0]
+  udwm Transport-
+  -> Idle
+lpc 4000002F
+lpc 40000032
+state Idle input HintPolicyOrModeChanged
+  udwm Transport+
+  EnabledByPolicy [1]
+  Overridden [0]
+  capabilities DisplayModeViaGdi 1
+  capabilities DisplayModeViaMil 1
+  capabilities GraphicsAssesment 1
+  capabilities AllVerified 1
+  udwm Kernel+
+  udwm Composition+
+  -> HasDesktopComposition
+lpc 4000003A
+  udwm ModeChange [1718, 929, 32]
+state HasDesktopComposition input HintPolicyOrModeChanged
+  EnabledByPolicy [1]
+  Overridden [0]
+  capabilities DisplayModeViaGdi 1
+  capabilities DisplayModeViaMil 1
+  capabilities GraphicsAssesment 1
+  capabilities AllVerified 1
+  udwm Refresh
+  -> HasDesktopComposition
+lpc 4000001B
+lpc 40000022
+lpc 40000023
+lpc 4000002F
+lpc 4000002E
+lpc 40000032
+lpc 4000002F
+lpc 4000000A
+lpc 4000002F
+lpc 40000032
+lpc 4000002D

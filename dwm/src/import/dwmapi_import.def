@@ -1,0 +1,10 @@
+; dwmapi, delay-loaded. The private functions are imported by ordinal, like the original.
+LIBRARY dwmapi.dll
+EXPORTS
+    DwmIsCompositionEnabled
+    DwmGetWindowAttribute
+    DwmQueryThumbnailSourceSize
+    DwmUpdateThumbnailProperties
+    DwmpGetAssessment @118 NONAME
+    DwmpGetAssessmentUsage @119 NONAME
+    DwmpRegisterThumbnail @124 NONAME

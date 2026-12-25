@@ -1,0 +1,7 @@
+; What the original imports from KERNEL32 but the current SDK puts elsewhere or leaves out.
+LIBRARY KERNEL32.dll
+EXPORTS
+    DelayLoadFailureHook
+    RegCreateKeyExW
+    RegGetValueW
+    RegSetValueExW

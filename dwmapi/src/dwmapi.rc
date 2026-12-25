@@ -1,0 +1,42 @@
+// Resources of dwmapi.dll. The MUI configuration and the ETW manifest of Microsoft-Windows-Dwm-Api (WEVT_TEMPLATE,
+// docs/dwmapi.md section 11) are copied byte for byte from the original by tools/extract_rsrc.py. The original has no
+// manifest. `tools/extract_rsrc.py check <dll>` compares a build with the original.
+//
+// The version block is OpenDWM's: its shared values come from OpenDwmVersion.h (../tools/version.py, from
+// ../shared/version.ini), the rest is the original's.
+
+#include <winres.h>
+#include "OpenDwmVersion.h"
+
+#include "res/resources.rc"
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+
+1 VERSIONINFO
+ FILEVERSION OPENDWM_VERSION
+ PRODUCTVERSION OPENDWM_VERSION
+ FILEFLAGSMASK 0x3F
+ FILEFLAGS 0x0
+ FILEOS 0x40004
+ FILETYPE 0x2
+ FILESUBTYPE 0x0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", OPENDWM_COMPANYNAME_STR
+            VALUE "FileDescription", "Microsoft Desktop Window Manager API"
+            VALUE "FileVersion", OPENDWM_FILEVERSION_STR
+            VALUE "InternalName", "dwmapi.dll"
+            VALUE "LegalCopyright", OPENDWM_LEGALCOPYRIGHT_STR
+            VALUE "OriginalFilename", "dwmapi.dll"
+            VALUE "ProductName", OPENDWM_PRODUCTNAME_STR
+            VALUE "ProductVersion", OPENDWM_PRODUCTVERSION_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 0x4B0
+    END
+END

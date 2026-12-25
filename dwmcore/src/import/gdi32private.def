@@ -1,0 +1,17 @@
+; Private GDI32.dll exports dwmcore.dll imports that the SDK import library lacks (export/imports.txt; checked with
+; tools/pe.py imports). Windows 7 only: the redirected-surface (DwmHLSurf*) and notification-token interface of
+; win32k, used by CMilGdiSpriteBitmap, CSurfaceManager and CWindowNode. All but GdiEntry13 are imported by ordinal;
+; their names are the PDB's __imp_ symbols of the IAT slots (IAT address in the comment).
+LIBRARY GDI32.dll
+EXPORTS
+    GdiEntry13
+    DwmHLSurfSetSignalOnDirty               @1000 NONAME    ; 0x7FF4E175508
+    DwmHLsurfSetUpdatedId                   @1002 NONAME    ; 0x7FF4E1755B0
+    DwmGetSurfaceData                       @1003 NONAME    ; 0x7FF4E175510
+    DrvQueryAdapterPopulationUniqueness     @1004 NONAME    ; 0x7FF4E175550
+    DwmQueryCompositionId                   @1005 NONAME    ; 0x7FF4E1755A8
+    DwmGetRedirectionStyle                  @1006 NONAME    ; 0x7FF4E175540
+    DwmHLSurfGetDirtyRgn                    @1007 NONAME    ; 0x7FF4E175500
+    DwmHLSurfOpenCompositorRef              @1009 NONAME    ; 0x7FF4E175598
+    DwmHLSurfCloseCompositorRef             @1010 NONAME    ; 0x7FF4E1755A0
+    DwmGetNotificationTokens                @1011 NONAME    ; 0x7FF4E175520

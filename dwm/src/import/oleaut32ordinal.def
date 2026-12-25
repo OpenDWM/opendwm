@@ -1,0 +1,5 @@
+; The original imports the BSTR functions by ordinal.
+LIBRARY OLEAUT32.dll
+EXPORTS
+    SysAllocString @2 NONAME
+    SysFreeString @6 NONAME

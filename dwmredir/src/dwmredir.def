@@ -1,0 +1,20 @@
+; Exports of dwmredir.dll (Windows 7 SP1, x64): named, ordinals 1 to 14. The originals are C++ functions exported under
+; their plain names, so each entry maps to the decorated name the PDB gives, and the linker checks the signature.
+EXPORTS
+    DwmInitializeTransport=?DwmInitializeTransport@@YAJPEBUStartupInfo@@PEAUCompositionInfo@@@Z @1
+    DwmRedirectionManagerDispatchMessage=?DwmRedirectionManagerDispatchMessage@@YAJPEAUIPortMessage@@PEBU_REMOTE_PORT_VIEW@@@Z @2
+    DwmRedirectionManagerEnableMMCSS=?DwmRedirectionManagerEnableMMCSS@@YAJ_N@Z @3
+    DwmRedirectionManagerFailMessage=?DwmRedirectionManagerFailMessage@@YAJPEAUIPortMessage@@J@Z @4
+    DwmRedirectionManagerInitialize=?DwmRedirectionManagerInitialize@@YAJPEAUCompositionInfo@@PEAUIDwmRedirectionClient@@P6AJPEBUMIL_MESSAGE@@@ZPEAPEAUIDwmRedirectionManager@@@Z @5
+    DwmRedirectionManagerLockMemoryAllocations=?DwmRedirectionManagerLockMemoryAllocations@@YAJ_N@Z @6
+    DwmRedirectionManagerPlayingVideo=?DwmRedirectionManagerPlayingVideo@@YAJ_N@Z @7
+    DwmRedirectionManagerSetClientChannel=?DwmRedirectionManagerSetClientChannel@@YAXPEAUMIL_CHANNEL__@@@Z @8
+    DwmRedirectionManagerSetClientRenderTarget=?DwmRedirectionManagerSetClientRenderTarget@@YAJPEAUMIL_CHANNEL__@@I@Z @9
+    DwmRedirectionManagerShouldRemainOnHibernate=?DwmRedirectionManagerShouldRemainOnHibernate@@YAJPEA_N@Z @10
+    DwmRedirectionManagerShutdown=?DwmRedirectionManagerShutdown@@YAJXZ @11
+    DwmRedirectionManagerWaitForMultipleObjects=?DwmRedirectionManagerWaitForMultipleObjects@@YAJKPEBQEAXPEAK@Z @12
+    DwmShutdownTransport=?DwmShutdownTransport@@YAJPEAUCompositionInfo@@@Z @13
+    DwmVersionCheck=?DwmVersionCheck@@YAJI@Z @14
+    ; PORT10: not in the original (src/platform/UserKeys.h). Plain C names.
+    DwmRedirectionManagerOpenUserKey @15
+    DwmRedirectionManagerSetUserKeys @16

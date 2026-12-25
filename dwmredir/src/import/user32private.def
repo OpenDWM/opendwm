@@ -1,0 +1,10 @@
+; The private user32 entry points dwmredir.dll imports. Everything else comes from the SDK.
+; DwmGetDxRgn stays by ordinal, like the original's import.
+LIBRARY USER32.dll
+EXPORTS
+    DwmGetDxRgn @1553 NONAME
+    GetWindowCompositionAttribute
+    GetWindowCompositionInfo
+    GetWindowRgnEx
+    GhostWindowFromHungWindow
+    IsWindowInDestroy

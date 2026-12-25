@@ -1,0 +1,16 @@
+LIBRARY dwmredir
+EXPORTS
+    DwmInitializeTransport=T_DwmInitializeTransport @1
+    DwmRedirectionManagerDispatchMessage=T_DwmRedirectionManagerDispatchMessage @2
+    DwmRedirectionManagerEnableMMCSS=T_DwmRedirectionManagerEnableMMCSS @3
+    DwmRedirectionManagerFailMessage=T_DwmRedirectionManagerFailMessage @4
+    DwmRedirectionManagerInitialize=T_DwmRedirectionManagerInitialize @5
+    DwmRedirectionManagerLockMemoryAllocations=T_DwmRedirectionManagerLockMemoryAllocations @6
+    DwmRedirectionManagerPlayingVideo=T_DwmRedirectionManagerPlayingVideo @7
+    DwmRedirectionManagerSetClientChannel=T_DwmRedirectionManagerSetClientChannel @8
+    DwmRedirectionManagerSetClientRenderTarget=T_DwmRedirectionManagerSetClientRenderTarget @9
+    DwmRedirectionManagerShouldRemainOnHibernate=T_DwmRedirectionManagerShouldRemainOnHibernate @10
+    DwmRedirectionManagerShutdown=T_DwmRedirectionManagerShutdown @11
+    DwmRedirectionManagerWaitForMultipleObjects=T_DwmRedirectionManagerWaitForMultipleObjects @12
+    DwmShutdownTransport=T_DwmShutdownTransport @13
+    DwmVersionCheck=T_DwmVersionCheck @14

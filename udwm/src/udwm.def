@@ -1,0 +1,7 @@
+; Exports of uDWM.dll (Windows 7, x64). All are by ordinal only; dwm.exe resolves them by number.
+; The original functions are C++ (extern "C++"), so the decorated names are listed here.
+LIBRARY uDWM
+EXPORTS
+    ?DwmClientStartup@@YAJPEBUStartupInfo@@PEAUCompositionInfo@@@Z  @101 NONAME
+    ?DwmClientNotifyRedirectionShutdown@@YAJXZ                       @102 NONAME
+    ?DwmClientShutdown@@YAJXZ                                        @103 NONAME

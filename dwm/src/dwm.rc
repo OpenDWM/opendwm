@@ -1,0 +1,45 @@
+// Resources of dwm.exe. The MUI configuration and the ETW manifest (WEVT_TEMPLATE) are copied byte for byte from the
+// original by tools/extract_rsrc.py (docs/dwm.md section 8); strings, the dialog and the event messages stay in
+// dwm.exe.mui. The manifest is ours, for its DPI awareness (docs/dpi-plan.md). `tools/extract_rsrc.py check <exe>`
+// compares the rest of a build with the original.
+//
+// The version block is OpenDWM's: its shared values come from OpenDwmVersion.h (../tools/version.py, from
+// ../shared/version.ini), the rest is the original's.
+
+#include <winres.h>
+#include "OpenDwmVersion.h"
+
+#include "res/resources.rc"
+
+1 24 "dwm.manifest"
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+
+1 VERSIONINFO
+ FILEVERSION OPENDWM_VERSION
+ PRODUCTVERSION OPENDWM_VERSION
+ FILEFLAGSMASK 0x3F
+ FILEFLAGS 0x0
+ FILEOS 0x40004
+ FILETYPE 0x2
+ FILESUBTYPE 0x0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", OPENDWM_COMPANYNAME_STR
+            VALUE "FileDescription", "Desktop Window Manager"
+            VALUE "FileVersion", OPENDWM_FILEVERSION_STR
+            VALUE "InternalName", "dwm.exe"
+            VALUE "LegalCopyright", OPENDWM_LEGALCOPYRIGHT_STR
+            VALUE "OriginalFilename", "dwm.exe"
+            VALUE "ProductName", OPENDWM_PRODUCTNAME_STR
+            VALUE "ProductVersion", OPENDWM_PRODUCTVERSION_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 0x4B0
+    END
+END

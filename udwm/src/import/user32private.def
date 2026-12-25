@@ -1,0 +1,8 @@
+; Private USER32.dll exports uDWM.dll imports that the SDK import library lacks (dll/export/imports.txt).
+; UpdateWindowTransform (gone on 19041) and SetWindowRgnEx (replaced by NtMIT* from build 15063 on) are runtime
+; bindings (src/platform/Bindings.inl, Imports.cpp).
+LIBRARY USER32.dll
+EXPORTS
+    GetWindowMinimizeRect
+    GetWindowRgnEx
+    PaintMonitor

@@ -1,0 +1,16 @@
+; The dwmredir exports dwm.exe imports. The SDK has no import library for dwmredir.
+LIBRARY dwmredir.dll
+EXPORTS
+    DwmInitializeTransport
+    DwmRedirectionManagerDispatchMessage
+    DwmRedirectionManagerEnableMMCSS
+    DwmRedirectionManagerFailMessage
+    DwmRedirectionManagerLockMemoryAllocations
+    DwmRedirectionManagerOpenUserKey
+    DwmRedirectionManagerPlayingVideo
+    DwmRedirectionManagerSetUserKeys
+    DwmRedirectionManagerShouldRemainOnHibernate
+    DwmRedirectionManagerShutdown
+    DwmRedirectionManagerWaitForMultipleObjects
+    DwmShutdownTransport
+    DwmVersionCheck

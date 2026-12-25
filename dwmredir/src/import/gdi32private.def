@@ -1,0 +1,5 @@
+; The private gdi32 entry points dwmredir.dll imports, by ordinal like the original's imports.
+LIBRARY GDI32.dll
+EXPORTS
+    DwmHLsurfSetPresentFlags @1001 NONAME
+    DwmHLSurfGetDirtyRgn @1007 NONAME

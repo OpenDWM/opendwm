@@ -1,0 +1,12 @@
+; Private USER32.dll exports dwmcore.dll imports that the SDK import library lacks (export/imports.txt; checked with
+; tools/pe.py imports). Windows 7 only: the swap-chain bindings of DX redirection (CFlipChain, CWindowNode) and the
+; DX visible region. DwmGetDxRgn is imported by ordinal; its name is the PDB's __imp_ symbol of the IAT slot.
+LIBRARY USER32.dll
+EXPORTS
+    SfmDxOpenSwapChain
+    SfmDxQuerySwapChainBindingStatus
+    SfmDxReleaseSwapChain
+    SfmDxReportPendingBindingsToDwm
+    SfmDxSetSwapChainBindingStatus
+    SfmDxSetSwapChainStats
+    DwmGetDxRgn                             @1553 NONAME

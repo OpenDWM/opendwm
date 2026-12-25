@@ -1,0 +1,65 @@
+; Exports of dwmapi.dll (Windows 7 SP1, x64): ordinals 100 to 154, exactly as the original (docs/dwmapi.md section 2.1).
+; 26 named, 29 NONAME. Callers import the private functions by ordinal: never renumber, never name a NONAME entry.
+; The NONAME entries carry IDA's PDB names; the names only reach the import library, not the DLL.
+;
+; Two alias classes share one body each, as in the original (section 2.2):
+;   104 = 108                              DwmpSetColorizationColor       E_NOTIMPL
+;   109 = 110 = 111 = 112 = 117 = 139 = 140  DwmGetGraphicsStreamClient     DWM_E_COMPOSITIONDISABLED
+; tools/gen_portable_exports.py --dll compares the built table with Windows 7's and 10240's (applications import it).
+LIBRARY dwmapi
+EXPORTS
+    DwmpDxGetWindowSharedSurface                @100 NONAME
+    DwmpDxUpdateWindowSharedSurface             @101 NONAME
+    DwmEnableComposition                        @102
+    DwmpRestartComposition                      @103 NONAME
+    DwmpSetColorizationColor                    @104 NONAME
+    DwmpStartOrStopFlip3D                       @105 NONAME
+    DwmpIsCompositionCapable                    @106 NONAME
+    DwmpGetGlobalState                          @107 NONAME
+    DwmpRetired108=DwmpSetColorizationColor     @108 NONAME
+    DwmpRetired109=DwmGetGraphicsStreamClient   @109 NONAME
+    DwmpRetired110=DwmGetGraphicsStreamClient   @110 NONAME
+    DwmAttachMilContent=DwmGetGraphicsStreamClient @111
+    DwmpRetired112=DwmGetGraphicsStreamClient   @112 NONAME
+    DwmpActivateLivePreview                     @113 NONAME
+    DwmpQueryThumbnailType                      @114 NONAME
+    DwmpStartupViaUserInit                      @115 NONAME
+    DwmDefWindowProc                            @116
+    DwmDetachMilContent=DwmGetGraphicsStreamClient @117
+    DwmpGetAssessment                           @118 NONAME
+    DwmpGetAssessmentUsage                      @119 NONAME
+    DwmpSetAssessmentUsage                      @120 NONAME
+    DwmpIsSessionDWM                            @121 NONAME
+    DwmEnableBlurBehindWindow                   @122
+    DwmEnableMMCSS                              @123
+    DwmpRegisterThumbnail                       @124 NONAME
+    DwmpDxBindSwapChain                         @125 NONAME
+    DwmpDxUnbindSwapChain                       @126 NONAME
+    DwmpGetColorizationParameters               @127 NONAME
+    DwmpDxgiIsThreadDesktopComposited           @128 NONAME
+    DwmpDxgiDisableRedirection                  @129 NONAME
+    DwmpDxgiEnableRedirection                   @130 NONAME
+    DwmpSetColorizationParameters               @131 NONAME
+    DwmpGetCompositionTimingInfoEx              @132 NONAME
+    DwmpDxUpdateWindowRedirectionBltSurface     @133 NONAME
+    DwmpDxSetContentHostingInformation          @134 NONAME
+    DwmExtendFrameIntoClientArea                @135
+    DwmFlush                                    @136
+    DwmGetColorizationColor                     @137
+    DwmGetCompositionTimingInfo                 @138
+    DwmGetGraphicsStreamClient                  @139
+    DwmGetGraphicsStreamTransformHint=DwmGetGraphicsStreamClient @140
+    DwmGetTransportAttributes                   @141
+    DwmGetWindowAttribute                       @142
+    DwmInvalidateIconicBitmaps                  @143
+    DwmIsCompositionEnabled                     @144
+    DwmModifyPreviousDxFrameDuration            @145
+    DwmQueryThumbnailSourceSize                 @146
+    DwmRegisterThumbnail                        @147
+    DwmSetDxFrameDuration                       @148
+    DwmSetIconicLivePreviewBitmap               @149
+    DwmSetIconicThumbnail                       @150
+    DwmSetPresentParameters                     @151
+    DwmSetWindowAttribute                       @152
+    DwmUnregisterThumbnail                      @153
+    DwmUpdateThumbnailProperties                @154

@@ -1,0 +1,69 @@
+; Exports of dwmcore.dll: a contract between our modules (dwm, udwm and dwmredir import them by name through their
+; src/import/ .def files), not a copy of the original's table. It started as the original's 54 named exports with its
+; ordinals (../shared/dll/dwmcore/export/exports.txt). The functions are C++, exported undecorated: each name maps to
+; the decorated symbol of our declaration (milcore.h), so a changed signature changes its decorated name here too.
+; MILCreateFactory is extern "C". MilConnection_RecordUCE, MilCoreClientIsDwm and MilTransport_AddRef point at folded
+; COMDAT bodies in the original (Globals.md section 2.9); the decorated names of the last two come from dwmredir's PDB,
+; and MilConnection_RecordUCE (no client, no symbol) is extern "C".
+LIBRARY dwmcore
+EXPORTS
+    MIL3DCalcBrushToIdealSampleSpace=?MIL3DCalcBrushToIdealSampleSpace@@YAJPEBV?$CMatrix@ULocal3D@CoordinateSpace@@UPageInPixels@2@@@PEBVCMilPointAndSize3F@@PEBV?$CRectF@UBaseSampling@CoordinateSpace@@@@PEAV?$CMatrix@UBaseSampling@CoordinateSpace@@UIdealSampling@2@@@@Z @1
+    MIL3DCalcProjected2DBounds=?MIL3DCalcProjected2DBounds@@YAJPEBV?$CMatrix@ULocal3D@CoordinateSpace@@UPageInPixels@2@@@PEBVCMilPointAndSize3F@@PEAV?$CRectF@UPageInPixels@CoordinateSpace@@@@@Z @2
+    MilChannel_AppendCommandData=?MilChannel_AppendCommandData@@YAJPEAUMIL_CHANNEL__@@PEAXI@Z @3
+    MilChannel_BeginCommand=?MilChannel_BeginCommand@@YAJPEAUMIL_CHANNEL__@@PEAXII@Z @4
+    MilChannel_CommitChannel=?MilChannel_CommitChannel@@YAJPEAUMIL_CHANNEL__@@@Z @5
+    MilChannel_EndCommand=?MilChannel_EndCommand@@YAJPEAUMIL_CHANNEL__@@@Z @6
+    MilChannel_FreeSyncCommandReplay=?MilChannel_FreeSyncCommandReplay@@YAJPEAUMIL_CHANNEL__@@PEAUMIL_MESSAGE@@I@Z @7
+    MilChannel_GetMarshalType=?MilChannel_GetMarshalType@@YAJPEAUMIL_CHANNEL__@@PEAW4Enum@MilMarshalType@@@Z @8
+    MilChannel_SendSyncCommand=?MilChannel_SendSyncCommand@@YAJPEBXIPEAUMIL_CHANNEL__@@PEAUMIL_MESSAGE@@I@Z @9
+    MilChannel_SetNotificationWindow=?MilChannel_SetNotificationWindow@@YAJPEAUMIL_CHANNEL__@@PEAUHWND__@@I@Z @10
+    MilChannel_SetReceiveBroadcastMessages=?MilChannel_SetReceiveBroadcastMessages@@YAJPEAUMIL_CHANNEL__@@_N@Z @11
+    MilCommandTransport_AddRef=?MilCommandTransport_AddRef@@YAKPEAUHMIL_COMMANDTRANSPORT__@@@Z @12
+    MilCommandTransport_Release=?MilCommandTransport_Release@@YAKPEAUHMIL_COMMANDTRANSPORT__@@@Z @13
+    MilCompositionEngine_DeinitializePartitionManager=?MilCompositionEngine_DeinitializePartitionManager@@YAJXZ @14
+    MilCompositionEngine_GetComposedEventId=?MilCompositionEngine_GetComposedEventId@@YAJPEAI@Z @15
+    MilCompositionEngine_GetFeedbackReader=?MilCompositionEngine_GetFeedbackReader@@YAJPEAPEAX@Z @16
+    MilCompositionEngine_InitializePartitionManager=?MilCompositionEngine_InitializePartitionManager@@YAJHPEAXW4Enum@MilScheduleType@@@Z @17
+    MilCompositionEngine_UpdateSchedulerSettings=?MilCompositionEngine_UpdateSchedulerSettings@@YAJHW4Enum@MilScheduleType@@@Z @18
+    MilComposition_PeekNextMessage=?MilComposition_PeekNextMessage@@YAJPEAUMIL_CHANNEL__@@PEAUMIL_MESSAGE@@_KPEAH@Z @19
+    MilComposition_SyncFlush=?MilComposition_SyncFlush@@YAJPEAUMIL_CHANNEL__@@@Z @20
+    MilComposition_WaitForNextMessage=?MilComposition_WaitForNextMessage@@YAJPEAUMIL_CHANNEL__@@KPEBQEAXHKPEAK@Z @21
+    MilConnectionManager_NotifyHostEvent=?MilConnectionManager_NotifyHostEvent@@YAJPEAUHMIL_CONNECTIONMANAGER__@@W4Enum@MilMessageClass@@J@Z @22
+    MilConnection_ClearSfmEventOnPartition=?MilConnection_ClearSfmEventOnPartition@@YAJPEAUHMIL_CONNECTION__@@PEAUMIL_CHANNEL__@@@Z @23
+    MilConnection_CreateChannel=?MilConnection_CreateChannel@@YAJPEAUHMIL_CONNECTION__@@PEAUMIL_CHANNEL__@@PEAPEAU2@@Z @24
+    MilConnection_DestroyChannel=?MilConnection_DestroyChannel@@YAJPEAUMIL_CHANNEL__@@@Z @25
+    MilConnection_HandleSfmEventOnPartition=?MilConnection_HandleSfmEventOnPartition@@YAJPEAUHMIL_CONNECTION__@@PEAUMIL_CHANNEL__@@@Z @26
+    MilConnection_RecordUCE                          @27
+    MilCoreClientIsDwm=?MilCoreClientIsDwm@@YAXXZ     @28
+    MilCrossThreadPacketTransport_Create=?MilCrossThreadPacketTransport_Create@@YAJPEAUHMIL_CONNECTIONMANAGER__@@W4Enum@MilMarshalType@@PEAPEAUHMIL_COMMANDTRANSPORT__@@@Z @29
+    MilPlayer_Create=?MilPlayer_Create@@YAJPEAPEAUHMIL_PLAYER__@@@Z @30
+    MilPlayer_Process=?MilPlayer_Process@@YAJPEAUHMIL_PLAYER__@@PEBE11I@Z @31
+    MilResource_CreateOrAddRefOnChannel=?MilResource_CreateOrAddRefOnChannel@@YAJPEAUMIL_CHANNEL__@@W4MIL_RESOURCE_TYPE@@PEAI@Z @32
+    MilResource_DuplicateHandle=?MilResource_DuplicateHandle@@YAJPEAUMIL_CHANNEL__@@I0PEAI@Z @33
+    MilResource_ReleaseOnChannel=?MilResource_ReleaseOnChannel@@YAJPEAUMIL_CHANNEL__@@IPEAH@Z @34
+    MilResource_SendCommand=?MilResource_SendCommand@@YAJPEAXIPEAUMIL_CHANNEL__@@@Z @35
+    MilResource_SendCommandBitmapSource=?MilResource_SendCommandBitmapSource@@YAJIPEAUIMILBitmapSource@@HHPEAUMIL_CHANNEL__@@@Z @36
+    MilTransport_AddRef=?MilTransport_AddRef@@YAKPEAUHMIL_CONNECTION__@@@Z @37
+    MilTransport_Close=?MilTransport_Close@@YAJPEAUHMIL_COMMANDTRANSPORT__@@@Z @38
+    MilTransport_Create=?MilTransport_Create@@YAJPEAUHMIL_CONNECTIONMANAGER__@@PEAUMIL_TRANSPORT_PARAMETERS@@_KPEAPEAUHMIL_CONNECTION__@@@Z @39
+    MilTransport_CreateFromPacketTransport=?MilTransport_CreateFromPacketTransport@@YAJPEAUHMIL_CONNECTIONMANAGER__@@PEAUHMIL_COMMANDTRANSPORT__@@PEAPEAUHMIL_CONNECTION__@@@Z @40
+    MilTransport_CreateSurfaceManager=?MilTransport_CreateSurfaceManager@@YAJPEAPEAUIMilRedirectedGDISurfaceManager@@@Z @41
+    MilTransport_CreateTransportParameters=?MilTransport_CreateTransportParameters@@YAJ_NPEAHPEAIPEAPEAUMIL_TRANSPORT_PARAMETERS@@PEA_K@Z @42
+    MilTransport_DisconnectTransport=?MilTransport_DisconnectTransport@@YAJPEAUHMIL_CONNECTION__@@@Z @43
+    MilTransport_InitializeConnectionManager=?MilTransport_InitializeConnectionManager@@YAJPEAUIMilRedirectedGDISurfaceManager@@PEAPEAUHMIL_CONNECTIONMANAGER__@@@Z @44
+    MilTransport_Open=?MilTransport_Open@@YAJPEAUHMIL_COMMANDTRANSPORT__@@PEAUIMilNotificationTransport@@@Z @45
+    MilTransport_PostPacket=?MilTransport_PostPacket@@YAJPEAUHMIL_COMMANDTRANSPORT__@@PEAUUCE_RDP_HEADER@@@Z @46
+    MilTransport_Release=?MilTransport_Release@@YAKPEAUHMIL_CONNECTION__@@@Z @47
+    MilTransport_ShutDownConnectionManager=?MilTransport_ShutDownConnectionManager@@YAJPEAUHMIL_CONNECTIONMANAGER__@@@Z @48
+    MilUtility_GetTileBrushMapping=?MilUtility_GetTileBrushMapping@@YAXPEBU_D3DMATRIX@@0W4Enum@MilStretch@@W42MilHorizontalAlignment@@W42MilVerticalAlignment@@W42MilBrushMappingMode@@4PEBUMilPointAndSizeD@@5PEAU7@6PEAU1@PEAH@Z @49
+    MilVersionCheck=?MilVersionCheck@@YAJI@Z         @50
+    MilVisualTarget_AttachToHwnd=?MilVisualTarget_AttachToHwnd@@YAJPEAUHWND__@@@Z @51
+    MilVisualTarget_DetachFromHwnd=?MilVisualTarget_DetachFromHwnd@@YAJPEAUHWND__@@@Z @52
+    SetMilPerfInstrumentationFlags=?SetMilPerfInstrumentationFlags@@YAXI@Z @53
+    MILCreateFactory                                 @54
+    ; PORT10: not in the original (src/platform/MitInput.h): the Master Input Thread, for udwm. Plain C names.
+    MilInput_Start                                   @55
+    MilInput_Stop                                    @56
+    MilInput_RequestCursorUpdate                     @57
+    MilInput_HitTestMouse                            @58
+    MilInput_HitTestInteraction                      @59

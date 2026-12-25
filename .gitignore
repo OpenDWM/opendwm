@@ -1,0 +1,42 @@
+# Original Windows 7 binaries, IDA databases and their exports (not redistributable)
+/shared/dll/
+
+# Build output: the superbuild's and each project's own
+/build/
+/build-dbg/
+/dwm/build/
+/dwmapi/build/
+/dwmcore/build/
+/dwmredir/build/
+/rdsdwmdr/build/
+/udwm/build/
+
+# dwmredir session tapes: recorded on the Windows 7 VM, large, and optional (tests skip when absent)
+/dwmredir/tests/tapes/
+
+# The test VMs of this machine, with their accounts (.config/example.conf)
+/.config/*
+!/.config/example.conf
+
+# Python bytecode caches
+__pycache__/
+
+# Captures and logs of VM runs, and the references they are compared with: large, and only on the machine that made them
+/shared/accent*/
+/shared/dcompsuite/
+/shared/dpi*/
+/shared/hosted*/
+/shared/takeover*/
+/shared/tapes*/
+/shared/wucsuite/
+
+# The originals' resources, which CMake extracts from shared/dll/ (tools/extract_rsrc.py)
+/*/src/res/
+
+# Local tool state and crash dumps
+/.claude/
+*.stackdump
+
+# MSVCRT DLL and Windows 7 theme
+/shared/msvcrt.lib
+/theme/

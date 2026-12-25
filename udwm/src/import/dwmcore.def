@@ -1,0 +1,22 @@
+; Functions uDWM.dll imports from dwmcore.dll (from dll/export/imports.txt; MilInput_* are OpenDWM's, dwmcore's
+; src/platform/MitInput.h).
+LIBRARY dwmcore
+EXPORTS
+    MilChannel_AppendCommandData
+    MilChannel_BeginCommand
+    MilChannel_CommitChannel
+    MilChannel_EndCommand
+    MilChannel_FreeSyncCommandReplay
+    MilChannel_GetMarshalType
+    MilChannel_SendSyncCommand
+    MilConnection_CreateChannel
+    MilConnection_DestroyChannel
+    MilResource_CreateOrAddRefOnChannel
+    MilResource_ReleaseOnChannel
+    MilResource_SendCommand
+    MilResource_SendCommandBitmapSource
+    MilInput_Start
+    MilInput_Stop
+    MilInput_RequestCursorUpdate
+    MilInput_HitTestMouse
+    MilInput_HitTestInteraction

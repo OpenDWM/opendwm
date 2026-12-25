@@ -1,0 +1,15 @@
+; The private user32 entry points dwm.exe imports. Everything else comes from the SDK.
+LIBRARY USER32.dll
+EXPORTS
+    CheckDesktopByThreadId
+    DwmStartRedirection
+    DwmStopRedirection
+    GhostWindowFromHungWindow
+    HungWindowFromGhostWindow
+    InternalGetWindowIcon
+    OpenThreadDesktop
+    RegisterErrorReportingDialog
+    RegisterFrostWindow
+    RegisterGhostWindow
+    RegisterSessionPort
+    UnregisterSessionPort

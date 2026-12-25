@@ -1,0 +1,5 @@
+; SHGetSignatureInfo is imported by ordinal; the SDK does not have it.
+LIBRARY SHLWAPI.dll
+EXPORTS
+    PathFindFileNameW
+    SHGetSignatureInfo @559 NONAME

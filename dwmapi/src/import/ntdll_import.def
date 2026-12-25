@@ -1,0 +1,40 @@
+; The ntdll functions dwmapi.dll imports (export/imports.txt): LPC, sections, generic tables, ETW, WinSqm, and the
+; unwinding and stack capture functions, which kernel32.lib would otherwise supply; RtlGetVersion for src/platform/Platform.cpp;
+; the SID, ACL and descriptor functions for 10240's DwmpAllocateSecurityDescriptor (src/LocalApi.cpp), and NtCreateEvent for 19041's
+; DwmpCreateSessionShutdownEvent (there too). Listed before the SDK's libraries.
+LIBRARY ntdll.dll
+EXPORTS
+    DbgPrintEx
+    DbgPrompt
+    EtwEventRegister
+    EtwEventUnregister
+    EtwEventWrite
+    NtConnectPort
+    NtCreateEvent
+    NtCreateSection
+    NtMapViewOfSection
+    NtQuerySystemInformation
+    NtRequestPort
+    NtRequestWaitReplyPort
+    NtUnmapViewOfSection
+    RtlAddAccessAllowedAce
+    RtlAllocateAndInitializeSid
+    RtlCaptureContext
+    RtlCaptureStackBackTrace
+    RtlCreateAcl
+    RtlCreateSecurityDescriptor
+    RtlDeleteElementGenericTable
+    RtlEnumerateGenericTableWithoutSplaying
+    RtlFreeSid
+    RtlGetVersion
+    RtlInitializeGenericTable
+    RtlInitUnicodeString
+    RtlInsertElementGenericTable
+    RtlLengthSid
+    RtlLookupElementGenericTable
+    RtlLookupFunctionEntry
+    RtlNumberGenericTableElements
+    RtlSetDaclSecurityDescriptor
+    RtlVirtualUnwind
+    WinSqmAddToStream
+    WinSqmIsOptedIn

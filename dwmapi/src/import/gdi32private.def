@@ -1,0 +1,6 @@
+; The private GDI32.dll entry points dwmapi.dll imports (docs/dwmapi.md section 6), which the SDK's gdi32.lib lacks.
+; Windows 7 only. DwmQueryCompositionId is imported by ordinal; its name is the PDB's __imp_ symbol of the IAT slot.
+LIBRARY GDI32.dll
+EXPORTS
+    GdiEntry13
+    DwmQueryCompositionId           @1005 NONAME    ; 0x7FF70F6B160

@@ -1,0 +1,4 @@
+; The original imports TaskDialogIndirect from COMCTL32 by ordinal.
+LIBRARY COMCTL32.dll
+EXPORTS
+    TaskDialogIndirect @345 NONAME

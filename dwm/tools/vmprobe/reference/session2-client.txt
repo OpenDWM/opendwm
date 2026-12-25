@@ -1,0 +1,80 @@
+DwmIsCompositionEnabled 0x0 1
+DwmGetColorizationColor 0x0 0x4D001036 0
+DwmEnableMMCSS on 0x0
+DwmEnableMMCSS off 0x0
+DwmFlush 0x0
+DwmRegisterThumbnail 0x0
+DwmQueryThumbnailSourceSize 0x0 0
+DwmUpdateThumbnailProperties 0x0
+DwmFlush 0x0
+DwmUnregisterThumbnail 0x0
+DwmExtendFrameIntoClientArea 0x0
+DwmIsCompositionEnabled 0x0 0
+DwmGetColorizationColor 0x0 0x4D001036 0
+DwmEnableMMCSS on 0x0
+DwmEnableMMCSS off 0x0
+DwmFlush 0x80263001
+DwmRegisterThumbnail 0x80263001
+DwmQueryThumbnailSourceSize 0x80263001 0
+DwmUpdateThumbnailProperties 0x80070057
+DwmFlush 0x80263001
+DwmUnregisterThumbnail 0x80263001
+DwmExtendFrameIntoClientArea 0x80263001
+DwmIsCompositionEnabled 0x0 1
+DwmGetColorizationColor 0x0 0x4D001036 0
+DwmEnableMMCSS on 0x0
+DwmEnableMMCSS off 0x0
+DwmFlush 0x0
+DwmRegisterThumbnail 0x0
+DwmQueryThumbnailSourceSize 0x0 0
+DwmUpdateThumbnailProperties 0x0
+DwmFlush 0x0
+DwmUnregisterThumbnail 0x0
+DwmExtendFrameIntoClientArea 0x0
+DwmEnableComposition off 0x0
+DwmIsCompositionEnabled 0x0 1
+DwmGetColorizationColor 0x0 0x4D001036 0
+DwmEnableMMCSS on 0x0
+DwmEnableMMCSS off 0x0
+DwmFlush 0x0
+DwmRegisterThumbnail 0x0
+DwmQueryThumbnailSourceSize 0x0 0
+DwmUpdateThumbnailProperties 0x0
+DwmFlush 0x0
+DwmUnregisterThumbnail 0x0
+DwmExtendFrameIntoClientArea 0x0
+ChangeDisplaySettings 16 0
+DwmIsCompositionEnabled 0x0 0
+DwmGetColorizationColor 0x0 0x4D001036 0
+DwmEnableMMCSS on 0x0
+DwmEnableMMCSS off 0x0
+DwmFlush 0x80263001
+DwmRegisterThumbnail 0x80263001
+DwmQueryThumbnailSourceSize 0x80263001 0
+DwmUpdateThumbnailProperties 0x80070057
+DwmFlush 0x80263001
+DwmUnregisterThumbnail 0x80263001
+DwmExtendFrameIntoClientArea 0x80263001
+ChangeDisplaySettings 32 0
+DwmIsCompositionEnabled 0x0 1
+DwmGetColorizationColor 0x0 0x4D001036 0
+DwmEnableMMCSS on 0x0
+DwmEnableMMCSS off 0x0
+DwmFlush 0x0
+DwmRegisterThumbnail 0x0
+DwmQueryThumbnailSourceSize 0x0 0
+DwmUpdateThumbnailProperties 0x0
+DwmFlush 0x0
+DwmUnregisterThumbnail 0x0
+DwmExtendFrameIntoClientArea 0x0
+DwmIsCompositionEnabled 0x0 1
+DwmGetColorizationColor 0x0 0x4D001036 0
+DwmEnableMMCSS on 0x0
+DwmEnableMMCSS off 0x0
+DwmFlush 0x0
+DwmRegisterThumbnail 0x0
+DwmQueryThumbnailSourceSize 0x0 0
+DwmUpdateThumbnailProperties 0x0
+DwmFlush 0x0
+DwmUnregisterThumbnail 0x0
+DwmExtendFrameIntoClientArea 0x0

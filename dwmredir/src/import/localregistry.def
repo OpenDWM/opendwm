@@ -1,0 +1,6 @@
+; The API set the original imports its other registry functions from. RegGetValueW is KERNEL32's (kernel32private.def).
+LIBRARY API-MS-Win-Core-LocalRegistry-L1-1-0.dll
+EXPORTS
+    RegCloseKey
+    RegOpenKeyExW
+    RegQueryValueExW

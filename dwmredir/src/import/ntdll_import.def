@@ -1,0 +1,21 @@
+; The ntdll functions dwmredir.dll imports: generic tables, ETW, process information, stack capture, and RtlGetVersion (src/platform/Platform.cpp).
+LIBRARY ntdll.dll
+EXPORTS
+    DbgPrintEx
+    DbgPrompt
+    EtwEventRegister
+    EtwEventUnregister
+    EtwEventWrite
+    NtQueryInformationProcess
+    NtQuerySystemInformation
+    RtlCaptureContext
+    RtlCaptureStackBackTrace
+    RtlDeleteElementGenericTable
+    RtlEnumerateGenericTableWithoutSplaying
+    RtlGetVersion
+    RtlInitializeGenericTable
+    RtlInsertElementGenericTable
+    RtlIsGenericTableEmpty
+    RtlLookupElementGenericTable
+    RtlLookupFunctionEntry
+    RtlVirtualUnwind

@@ -1,0 +1,6 @@
+; OpenDWM's rdsdwmdr.dll: the exports dwmcore looks up by name (docs/rdsdwmdr.md §2). The ordinals are 10240's.
+LIBRARY rdsdwmdr
+EXPORTS
+    DwmIndirectCreate        @1
+    DwmIndirectOutput        @2
+    DwmIndirectSetDebugFlag  @3

@@ -1,0 +1,6 @@
+; The WINSTA functions dwm.exe delay-loads.
+LIBRARY WINSTA.dll
+EXPORTS
+    WinStationFreePropertyValue
+    WinStationGetConnectionProperty
+    WinStationQueryInformationW

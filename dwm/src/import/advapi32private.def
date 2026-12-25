@@ -1,0 +1,6 @@
+; The WMI functions, which the SDK's advapi32.lib leaves out (delay-loaded, for CWmiEdidInfo).
+LIBRARY ADVAPI32.dll
+EXPORTS
+    WmiCloseBlock
+    WmiOpenBlock
+    WmiQuerySingleInstanceW

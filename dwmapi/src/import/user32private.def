@@ -1,0 +1,11 @@
+; The private USER32.dll entry points dwmapi.dll imports (docs/dwmapi.md section 6), which the SDK's user32.lib lacks.
+; Windows 7 only. DwmHintDxUpdate (#1554, another function on 19041) is a runtime binding instead (src/platform/Bindings.inl).
+LIBRARY USER32.dll
+EXPORTS
+    DwmGetDxSharedSurface
+    GetWindowCompositionAttribute
+    IsThreadDesktopComposited
+    IsTopLevelWindow
+    SetWindowCompositionAttribute
+    SfmDxBindSwapChain
+    SfmDxReleaseSwapChain

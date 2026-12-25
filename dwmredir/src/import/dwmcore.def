@@ -1,0 +1,32 @@
+; The dwmcore exports dwmredir.dll imports. The SDK has no import library for dwmcore.
+LIBRARY dwmcore.dll
+EXPORTS
+    MilChannel_AppendCommandData
+    MilChannel_BeginCommand
+    MilChannel_CommitChannel
+    MilChannel_EndCommand
+    MilChannel_GetMarshalType
+    MilChannel_SendSyncCommand
+    MilChannel_SetReceiveBroadcastMessages
+    MilCompositionEngine_DeinitializePartitionManager
+    MilCompositionEngine_GetComposedEventId
+    MilCompositionEngine_GetFeedbackReader
+    MilCompositionEngine_InitializePartitionManager
+    MilComposition_PeekNextMessage
+    MilComposition_SyncFlush
+    MilComposition_WaitForNextMessage
+    MilConnection_CreateChannel
+    MilConnection_DestroyChannel
+    MilCoreClientIsDwm
+    MilResource_CreateOrAddRefOnChannel
+    MilResource_DuplicateHandle
+    MilResource_ReleaseOnChannel
+    MilResource_SendCommand
+    MilTransport_AddRef
+    MilTransport_Create
+    MilTransport_CreateSurfaceManager
+    MilTransport_DisconnectTransport
+    MilTransport_InitializeConnectionManager
+    MilTransport_Release
+    MilTransport_ShutDownConnectionManager
+    MilVersionCheck

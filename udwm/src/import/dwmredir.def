@@ -1,0 +1,10 @@
+; Functions uDWM.dll imports from dwmredir.dll: the original's (dll/export/imports.txt) and OpenDWM's
+; DwmRedirectionManagerOpenUserKey.
+LIBRARY dwmredir
+EXPORTS
+    DwmRedirectionManagerInitialize
+    DwmRedirectionManagerOpenUserKey
+    DwmRedirectionManagerSetClientChannel
+    DwmRedirectionManagerSetClientRenderTarget
+    DwmRedirectionManagerShutdown
+    DwmVersionCheck
